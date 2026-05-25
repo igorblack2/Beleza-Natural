@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beleza Natural - Sua loja de cosméticos e produtos de beleza. Encontre os melhores produtos para cuidados com a pele, maquiagem e muito mais.">
+    <meta name="keywords" content="cosméticos, beleza, maquiagem, skincare, cuidados com a pele">
+    <meta name="author" content="Beleza Natural">
+    <title>Beleza Natural - Cosméticos e Beleza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header e Navegação -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="header-contact">
+                        <span><i class="fas fa-phone"></i> (55) 61 99447-9651</span>
+                        <span><i class="fas fa-envelope"></i> contato@belezanatural.com</span>
+                    </div>
+                    <div class="header-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="index.html">
+                            <i class="fas fa-spa"></i>
+                            <span>Beleza Natural</span>
+                        </a>
+                    </div>
+                    
+                    <div class="nav-search">
+                        <form class="search-form">
+                            <input type="text" placeholder="Buscar produtos..." id="searchInput">
+                            <button type="submit"><i class="fas fa-search"></i></button>
+                        </form>
+                    </div>
+                    
+                    <div class="nav-actions">
+                        <a href="#" class="nav-icon" id="userIcon" aria-label="Minha Conta">
+                            <i class="fas fa-user"></i>
+                            <span>Conta</span>
+                        </a>
+                        <a href="#" class="nav-icon" id="wishlistIcon" aria-label="Favoritos">
+                            <i class="fas fa-heart"></i>
+                            <span class="badge" id="wishlistCount">0</span>
+                        </a>
+                        <a href="#" class="nav-icon cart-icon" id="cartIcon" aria-label="Carrinho">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="badge" id="cartCount">0</span>
+                        </a>
+                        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="mobile-menu" id="mobileMenu">
+                    <ul class="mobile-nav-list">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#categorias">Categorias</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#skincare">Cuidados com a Pele</a></li>
+                        <li><a href="#avaliacoes">Avaliações</a></li>
+                        <li><a href="#entrega">Entrega</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+        <div class="desktop-menu" id="desktopMenu">
+            <div class="container">
+                <ul class="menu-list">
+                    <li class="menu-item has-dropdown">
+                        <a href="#categorias">Categorias <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#skincare">Skincare</a></li>
+                            <li><a href="#maquiagem">Maquiagem</a></li>
+                            <li><a href="#perfumaria">Perfumaria</a></li>
+                            <li><a href="#cabelos">Cabelos</a></li>
+                            <li><a href="#corpo">Corpo e Banho</a></li>
+                            <li><a href="#masculino">Linha Masculina</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item"><a href="#lancamentos">Lançamentos</a></li>
+                    <li class="menu-item"><a href="#promocoes">Promoções</a></li>
+                    <li class="menu-item"><a href="#marcas">Marcas</a></li>
+                    <li class="menu-item"><a href="#blog">Blog de Beleza</a></li>
+                    <li class="menu-item"><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Promocional Principal -->
+    <section class="hero-banner" id="home">
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1920');">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Nova Coleção 2026</span>
+                    <h1 class="hero-title">Beleza que Inspira Confiança</h1>
+                    <p class="hero-description">Descubra produtos exclusivos para realçar sua beleza natural com até 40% de desconto</p>
+                    <div class="hero-buttons">
+                        <a href="#produtos" class="btn btn-primary">Ver Produtos</a>
+                        <a href="#skincare" class="btn btn-secondary">Cuidados com a Pele</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=1920');">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Skincare Premium</span>
+                    <h1 class="hero-title">Rotina de Cuidados Diários</h1>
+                    <p class="hero-description">Produtos dermatologicamente testados para todos os tipos de pele</p>
+                    <div class="hero-buttons">
+                        <a href="#skincare" class="btn btn-primary">Conhecer Linha</a>
+                        <a href="#avaliacoes" class="btn btn-secondary">Ver Avaliações</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1920');">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Maquiagem Profissional</span>
+                    <h1 class="hero-title">Arrase em Qualquer Ocasião</h1>
+                    <p class="hero-description">As melhores marcas de maquiagem com preços imperdíveis</p>
+                    <div class="hero-buttons">
+                        <a href="#maquiagem" class="btn btn-primary">Comprar Agora</a>
+                        <a href="#promocoes" class="btn btn-secondary">Ver Ofertas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+        
+        <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Banner Promocional Secundário -->
+    <section class="promo-banners">
+        <div class="container">
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600" alt="Frete Grátis">
+                    <div class="promo-content">
+                        <h3>Frete Grátis</h3>
+                        <p>Em compras acima de R$ 199</p>
+                        <a href="#produtos" class="link-arrow">Aproveitar <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600" alt="Lançamentos">
+                    <div class="promo-content">
+                        <h3>Lançamentos</h3>
+                        <p>Novidades da semana</p>
+                        <a href="#lancamentos" class="link-arrow">Ver Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="promo-card">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" alt="Kits Especiais">
+                    <div class="promo-content">
+                        <h3>Kits Especiais</h3>
+                        <p>Economize até 50%</p>
+                        <a href="#kits" class="link-arrow">Conhecer <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorias de Produtos -->
+    <section class="categories-section" id="categorias">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Categorias</h2>
+                <p class="section-subtitle">Encontre o que você precisa</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card" data-category="skincare">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400" alt="Skincare">
+                        <div class="category-overlay">
+                            <h3>Skincare</h3>
+                            <p>124 Produtos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card" data-category="maquiagem">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400" alt="Maquiagem">
+                        <div class="category-overlay">
+                            <h3>Maquiagem</h3>
+                            <p>256 Produtos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card" data-category="perfumaria">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400" alt="Perfumaria">
+                        <div class="category-overlay">
+                            <h3>Perfumaria</h3>
+                            <p>89 Produtos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card" data-category="cabelos">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400" alt="Cabelos">
+                        <div class="category-overlay">
+                            <h3>Cabelos</h3>
+                            <p>167 Produtos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card" data-category="corpo">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400" alt="Corpo e Banho">
+                        <div class="category-overlay">
+                            <h3>Corpo e Banho</h3>
+                            <p>143 Produtos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card" data-category="masculino">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400" alt="Linha Masculina">
+                        <div class="category-overlay">
+                            <h3>Linha Masculina</h3>
+                            <p>78 Produtos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos em Destaque -->
+    <section class="products-section" id="produtos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Produtos em Destaque</h2>
+                <p class="section-subtitle">Os mais vendidos da semana</p>
+            </div>
+            
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="maquiagem">Maquiagem</button>
+                <button class="filter-btn" data-filter="perfumaria">Perfumaria</button>
+                <button class="filter-btn" data-filter="cabelos">Cabelos</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Produto 1 -->
+                <div class="product-card" data-category="skincare">
+                    <div class="product-badge">Mais Vendido</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400" alt="Sérum Facial Vitamina C">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(1)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(1)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(1)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skincare</span>
+                        <h3 class="product-title">Sérum Facial Vitamina C</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-old">R$ 189,90</span>
+                            <span class="price-new">R$ 149,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(1)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card" data-category="maquiagem">
+                    <div class="product-badge new">Novo</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400" alt="Base Líquida Matte">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(2)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(2)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(2)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Maquiagem</span>
+                        <h3 class="product-title">Base Líquida Matte Longa Duração</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-new">R$ 89,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(2)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=400" alt="Hidratante Facial">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(3)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(3)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(3)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skincare</span>
+                        <h3 class="product-title">Hidratante Facial com Ácido Hialurônico</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.2)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-new">R$ 129,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(3)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="product-card" data-category="perfumaria">
+                    <div class="product-badge sale">-20%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400" alt="Perfume Feminino">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(4)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(4)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(4)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Perfumaria</span>
+                        <h3 class="product-title">Perfume Floral Eau de Parfum 100ml</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-old">R$ 299,90</span>
+                            <span class="price-new">R$ 239,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(4)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 5 -->
+                <div class="product-card" data-category="cabelos">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=400" alt="Shampoo Reparador">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(5)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(5)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(5)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Cabelos</span>
+                        <h3 class="product-title">Shampoo Reparador com Óleo de Argan</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-new">R$ 59,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(5)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 6 -->
+                <div class="product-card" data-category="maquiagem">
+                    <div class="product-badge">Kit</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400" alt="Kit Pincéis">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(6)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(6)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(6)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Maquiagem</span>
+                        <h3 class="product-title">Kit 12 Pincéis Profissionais</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-old">R$ 199,90</span>
+                            <span class="price-new">R$ 159,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(6)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 7 -->
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image">
+                        <img src="protetor.jpg" alt="Protetor Solar">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(7)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(7)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(7)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skincare</span>
+                        <h3 class="product-title">Protetor Solar Facial FPS 60</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-new">R$ 79,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(7)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+
+                <!-- Produto 8 -->
+                <div class="product-card" data-category="corpo">
+                    <div class="product-badge sale">-15%</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?w=400" alt="Hidratante Corporal">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Adicionar aos favoritos" onclick="addToWishlist(8)">
+                                <i class="far fa-heart"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Visualização rápida" onclick="quickView(8)">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn" aria-label="Adicionar ao carrinho" onclick="addToCart(8)">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Corpo e Banho</span>
+                        <h3 class="product-title">Hidratante Corporal Manteiga de Karité</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.3)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-old">R$ 69,90</span>
+                            <span class="price-new">R$ 59,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart(8)">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="load-more">
+                <button class="btn btn-secondary" id="loadMoreBtn">Ver Mais Produtos</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Cuidados com a Pele -->
+    <section class="skincare-section" id="skincare">
+        <div class="container">
+            <div class="skincare-wrapper">
+                <div class="skincare-content">
+                    <span class="section-tag">Guia Completo</span>
+                    <h2 class="section-title">Cuidados com a Pele</h2>
+                    <p class="section-description">
+                        Descubra a rotina perfeita para cuidar da sua pele. Nossa equipe de especialistas 
+                        preparou um guia completo com os melhores produtos e dicas para cada tipo de pele.
+                    </p>
+                    
+                    <div class="skincare-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Limpeza</h4>
+                                <p>Remova impurezas e maquiagem com produtos adequados ao seu tipo de pele.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Tonificação</h4>
+                                <p>Equilibre o pH da pele e prepare para os próximos passos da rotina.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Hidratação</h4>
+                                <p>Mantenha sua pele hidratada e saudável com hidratantes específicos.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Proteção</h4>
+                                <p>Use protetor solar diariamente para prevenir envelhecimento precoce.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#produtos" class="btn btn-primary">Explorar Produtos de Skincare</a>
+                </div>
+                
+                <div class="skincare-image">
+                    <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800" alt="Cuidados com a Pele">
+                    <div class="skincare-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Produtos Dermatológicos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Área de Avaliações -->
+    <section class="reviews-section" id="avaliacoes">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O que Nossas Clientes Dizem</h2>
+                <p class="section-subtitle">Avaliações reais de quem já comprou</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Maria Silva">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Maria Silva</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Produtos incríveis! A entrega foi super rápida e a qualidade dos cosméticos é excelente. 
+                        Já fiz minha segunda compra e com certeza voltarei a comprar. Recomendo demais!"</p>
+                    </div>
+                    <div class="review-product">
+                        <span>Comprou: Sérum Facial Vitamina C</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="João Pedro">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>João Pedro</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Excelente atendimento! Tirei todas as minhas dúvidas pelo WhatsApp e recebi 
+                        recomendações perfeitas para minha pele oleosa. Produto chegou bem embalado."</p>
+                    </div>
+                    <div class="review-product">
+                        <span>Comprou: Kit Skincare Masculino</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Ana Carolina">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Ana Carolina</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Amei a base! Cobertura perfeita e durou o dia todo. O site é muito fácil de navegar 
+                        e as fotos dos produtos ajudam muito na escolha. Frete grátis foi um plus!"</p>
+                    </div>
+                    <div class="review-product">
+                        <span>Comprou: Base Líquida Matte</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Carlos Eduardo">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Carlos Eduardo</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Comprei de presente para minha esposa e ela adorou! O kit veio com uma embalagem 
+                        linda e produtos de qualidade. Preço justo e entrega no prazo."</p>
+                    </div>
+                    <div class="review-product">
+                        <span>Comprou: Kit Perfumaria Premium</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" alt="Fernanda Lima">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Fernanda Lima</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Minha pele nunca esteve tão bonita! Os produtos de skincare fizeram toda diferença 
+                        na minha rotina. Atendimento nota 10 e produtos originais."</p>
+                    </div>
+                    <div class="review-product">
+                        <span>Comprou: Rotina Completa Skincare</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Ricardo Mendes">
+                        </div>
+                        <div class="reviewer-info">
+                            <h4>Ricardo Mendes</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>"Site confiável e produtos de qualidade. Já sou cliente há 6 meses e nunca tive 
+                        problemas. A seção de cuidados com a pele me ajudou muito a escolher os produtos certos."</p>
+                    </div>
+                    <div class="review-product">
+                        <span>Comprou: Vários Produtos</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reviews-stats">
+                <div class="stat-item">
+                    <div class="stat-number">4.8</div>
+                    <div class="stat-label">Avaliação Média</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2.5k+</div>
+                    <div class="stat-label">Avaliações</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Recomendam</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15k+</div>
+                    <div class="stat-label">Clientes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Área de Entrega -->
+    <section class="delivery-section" id="entrega">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Informações de Entrega</h2>
+                <p class="section-subtitle">Entregamos para todo o Brasil</p>
+            </div>
+            
+            <div class="delivery-grid">
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Frete Grátis</h3>
+                    <p>Em compras acima de R$ 199,00 para todo o Brasil. Aproveite nossas promoções!</p>
+                </div>
+                
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Entregamos em até 3 dias úteis para capitais e 7 dias para interior. Rastreio disponível.</p>
+                </div>
+                
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>Embalagem Segura</h3>
+                    <p>Todos os produtos são embalados com cuidado para garantir que cheguem perfeitos até você.</p>
+                </div>
+                
+                <div class="delivery-card">
+                    <div class="delivery-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Troca Fácil</h3>
+                    <p>Em caso de problemas com a entrega, realizamos a troca ou devolução em até 7 dias.</p>
+                </div>
+            </div>
+            
+            <div class="delivery-info">
+                <div class="delivery-calculator">
+                    <h3>Calcule o Frete</h3>
+                    <p>Digite seu CEP para calcular o prazo e valor da entrega</p>
+                    <form class="cep-form" id="cepForm">
+                        <input type="text" placeholder="Digite seu CEP" maxlength="9" id="cepInput">
+                        <button type="submit" class="btn btn-primary">Calcular</button>
+                    </form>
+                    <div class="cep-result" id="cepResult" style="display: none;">
+                        <p><strong>CEP:</strong> <span id="resultCep"></span></p>
+                        <p><strong>Entrega:</strong> <span id="resultPrazo"></span></p>
+                        <p><strong>Valor:</strong> <span id="resultValor"></span></p>
+                    </div>
+                </div>
+                
+                <div class="delivery-regions">
+                    <h3>Regiões Atendidas</h3>
+                    <ul class="regions-list">
+                        <li><i class="fas fa-check"></i> São Paulo e Capital - 1 a 2 dias</li>
+                        <li><i class="fas fa-check"></i> Rio de Janeiro e Capital - 2 a 3 dias</li>
+                        <li><i class="fas fa-check"></i> Minas Gerais - 3 a 5 dias</li>
+                        <li><i class="fas fa-check"></i> Sul do Brasil - 4 a 6 dias</li>
+                        <li><i class="fas fa-check"></i> Nordeste - 5 a 8 dias</li>
+                        <li><i class="fas fa-check"></i> Norte e Centro-Oeste - 6 a 10 dias</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Receba Novidades e Ofertas Exclusivas</h2>
+                    <p>Cadastre-se em nossa newsletter e ganhe 10% de desconto na primeira compra!</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Digite seu e-mail" required>
+                    <button type="submit" class="btn btn-primary">Cadastrar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-spa"></i>
+                        <span>Beleza Natural</span>
+                    </div>
+                    <p>Sua loja de cosméticos e produtos de beleza. Oferecemos os melhores produtos 
+                    para cuidar de você com qualidade e preço justo.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Nossas Lojas</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Ajuda</h4>
+                    <ul>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Prazos de Entrega</a></li>
+                        <li><a href="#">Formas de Pagamento</a></li>
+                        <li><a href="#">Rastrear Pedido</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#skincare">Skincare</a></li>
+                        <li><a href="#maquiagem">Maquiagem</a></li>
+                        <li><a href="#perfumaria">Perfumaria</a></li>
+                        <li><a href="#cabelos">Cabelos</a></li>
+                        <li><a href="#corpo">Corpo e Banho</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo/SP</li>
+                        <li><i class="fas fa-phone"></i> (11) 99999-9999</li>
+                        <li><i class="fas fa-envelope"></i> contato@belezanatural.com</li>
+                        <li><i class="fas fa-clock"></i> Seg a Sex: 9h às 18h</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <span>Formas de Pagamento:</span>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fas fa-barcode"></i>
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Beleza Natural. Todos os direitos reservados.</p>
+                </div>
+                <div class="security-seals">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Site 100% Seguro</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a href="https://wa.me/55994479651?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." 
+       class="whatsapp-float" 
+       target="_blank" 
+       aria-label="Fazer pedido via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span>Fazer Pedido</span>
+    </a>
+
+    <!-- Modal de Produto -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo dinâmico -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Carrinho Lateral -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Itens do carrinho -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="checkout()">Finalizar Compra</button>
+            <a href="https://wa.me/5599447-9651" class="btn btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> Pedir via WhatsApp
+            </a>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
